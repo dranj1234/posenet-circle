@@ -1,0 +1,36 @@
+.heading{
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: 24px;
+width: 100%;
+margin: 0px;
+box-shadow: 15px 15px 15px teal;
+font-style: oblique;
+font-display: fallback;
+color: black;
+}
+
+.note{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: darkred;
+    color-scheme: initial;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.footer{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+    background-color: red;
+    color: darkblue;
+    font-style: oblique;
+   box-shadow: 15px 15px 15px darkolivegreen;
+   bottom: 0;
+   position: fixed;
+   width: 100%;
+}
+
+canvas{
+    border: 5px solid goldenrod;
+    border-radius: 20px;
+    box-shadow: 15px 15px 15px grey;
+}
